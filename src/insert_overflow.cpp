@@ -7,8 +7,6 @@
 
 namespace btree {
 
-namespace {
-
 constexpr int SPLIT_LEFT_COUNT = (ORDER + 1) / 2;
 constexpr int SPLIT_RIGHT_COUNT = ORDER + 1 - SPLIT_LEFT_COUNT;
 
@@ -49,8 +47,6 @@ bool updateParentAfterRedistribute(const std::string& filename,const PathStack& 
     }
     return true;
 }
-
-}  // namespace
 
 int tryRedistributeOnInsert(const std::string& filename,const PathStack& path,int leafPos,int key,int byteOffset) {
     if (leafPos <= 0 || leafPos >= path.length) {
