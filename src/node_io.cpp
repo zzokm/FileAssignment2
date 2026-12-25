@@ -8,7 +8,7 @@ using namespace std;
 namespace btree {
 
 // Every node has the same size (44 bytes), so node i starts at byte i * 44.
-static streamoff nodeOffset(int nodeIndex) {
+streamoff nodeOffset(int nodeIndex) {
     return static_cast<streamoff>(nodeIndex) *
            static_cast<streamoff>(sizeof(Node));
 }

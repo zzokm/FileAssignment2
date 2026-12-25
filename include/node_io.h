@@ -6,14 +6,16 @@
 
 namespace btree {
 
-bool readNode(const std::string& filename, int nodeIndex, Node& outNode);
-bool writeNode(const std::string& filename, int nodeIndex, const Node& node);
-int getTotalNodeCount(const std::string& filename);
-bool hasFreeNode(const std::string& filename);
-int countFreeNodes(const std::string& filename);
-int allocateFreeNode(const std::string& filename);
-bool releaseNodeToFreeList(const std::string& filename, int nodeIndex);
-bool validateFreeList(const std::string& filename);
+using namespace std;
+
+bool readNode(const string& filename, int nodeIndex, Node& outNode);
+bool writeNode(const string& filename, int nodeIndex, const Node& node);
+int getTotalNodeCount(const string& filename);
+bool hasFreeNode(const string& filename);
+int countFreeNodes(const string& filename);
+int allocateFreeNode(const string& filename);
+bool releaseNodeToFreeList(const string& filename, int nodeIndex);
+bool validateFreeList(const string& filename);
 
 }
 

@@ -6,13 +6,21 @@
 
 namespace btree {
 
-int tryRedistributeOnInsert(const std::string& file,amconst PathStack& path,int leafPos,int ke     y, int byteOffset);
+using namespace std;
 
-bool splitRootNode(const std::string& filenaconst Node& oldRoot,const Entry& incoming,int newStatus,int& outILeftdx, int& outRightIdx);
+int tryRedistributeOnInsert(const string& filename, const PathStack& path,
+                            int leafPos, int key, int byteOffset);
 
-bool insertIntoParentAndSplitIfNeeded(const std::string& filenaconst PathStack& path,int parentPos,int updatedChildIdx,int updatedCx,int newChildInx,   ,ewC,i      int newChildMax);
+bool splitRootNode(const string& filename, const Node& oldRoot,
+                   const Entry& incoming, int newStatus,
+                   int& outLeftIdx, int& outRightIdx);
 
-int handleLeafOverflow(const std::string& filecoStacknst Pathey,     int byteOffset);
+bool insertIntoParentAndSplitIfNeeded(const string& filename, const PathStack& path, int parentPos,
+                                     int updatedChildIdx, int updatedChildMax,
+                                     int newChildIdx, int newChildMax);
+
+int handleLeafOverflow(const string& filename, const PathStack& path,
+                       int key, int byteOffset);
 
 }
 

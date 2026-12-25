@@ -3,10 +3,12 @@
 
 #include <string>
 
-void CreateIndexFileFile(std::string filename, int numberOfRecords);
-int InsertNewRecordAtIndex(std::string filename, int Key, int ByteOffset);
-void DisplayIndexFileContent(std::string filename);
-int SearchARecord(std::string filename, int RecordID);
-int DeleteRecordFromIndex(std::string filename, int Key);
+using namespace std;
+
+void CreateIndexFileFile(string filename, int numberOfRecords);
+int InsertNewRecordAtIndex(string filename, int Key, int ByteOffset);
+void DisplayIndexFileContent(string filename);
+int SearchARecord(string filename, int RecordID);
+int DeleteRecordFromIndex(string filename, int Key);
 
 #endif

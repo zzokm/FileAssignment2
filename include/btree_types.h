@@ -6,6 +6,8 @@
 
 namespace btree {
 
+using namespace std;
+
 constexpr int ORDER = 5;
 constexpr int NODE_INTS = 1 + 2 * ORDER;
 constexpr int FREE_LIST_HEAD = 0;
@@ -19,7 +21,7 @@ constexpr int EMPTY_VALUE = -1;
 constexpr int MAX_TREE_HEIGHT = 32;
 
 struct Node {
-    std::array<int32_t, NODE_INTS> values;
+    array<int32_t, NODE_INTS> values;
 
     Node() {
         values.fill(EMPTY_VALUE);
@@ -48,7 +50,7 @@ struct Entry {
 };
 
 struct PathStack {
-    std::array<int, MAX_TREE_HEIGHT> nodeIndices{};
+    array<int, MAX_TREE_HEIGHT> nodeIndices{};
     int length = 0;
 
     void clear() { length = 0; }
